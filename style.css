@@ -231,3 +231,7 @@ h1 em{font-style:italic;color:var(--primary)}
   .post-body-box{padding:1.25rem 1rem}
   .post-sidebar{grid-template-columns:1fr}
 }
+
+/* WDFM expansion - sibling service links on merged hub pages */
+.sibling-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.5rem 1.5rem}
+.sibling-links li a{color:var(--primary);font-weight:600}
